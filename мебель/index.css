@@ -1,0 +1,60 @@
+.headerHUD{
+    background-color: rgb(39, 31, 31);
+    width: 3000px;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    z-index: 10;
+    display: flex;
+}
+
+#imgheader{
+width: 70px;
+height: 70px;
+padding: 15px 350px;
+position: absolute;
+}
+
+.headerHUDtxt{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 30px 440px;
+    color: white;
+}
+
+.catalog{
+    position: absolute;
+    z-index: 11;
+    color: white;
+    text-decoration: none;
+    font-size: 1.3em;
+    margin: 35px 750px;
+}
+
+    a:hover{
+        color: rgb(255, 255, 0);
+    }
+
+#phone{
+    position: absolute;
+    display: flex;
+    z-index: 11;
+    color: white;
+    text-decoration: none;
+    font-size: 1.5em;
+    margin: 35px 1399px;
+}
+
+.yourMID {
+    width: 3000px;
+    height: 1000px;
+    background-image: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+}
+
+.blue-filter {
+    position: absolute;
+    background-color: #20202034;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1017px;
+}
