@@ -4,7 +4,7 @@
     height: 100px;
     position: fixed;
     top: 0;
-    z-index: 10;
+    z-index: 100;
     display: flex;
 }
 
@@ -28,10 +28,12 @@ position: absolute;
     text-decoration: none;
     font-size: 1.3em;
     margin: 35px 750px;
+    transition: 0.5s;
 }
 
-    a:hover{
-        color: rgb(255, 255, 0);
+    .catalog:hover{
+        transition: 0.5s;
+        color: rgb(162, 130, 238);
     }
 
 #phone{
@@ -56,5 +58,226 @@ position: absolute;
     top: 0;
     left: 0;
     width: 100%;
-    height: 1017px;
+    height: 1009px;
+    z-index: 8;
+}
+
+.highlight-block{
+    max-height: 600px;
+    max-width: 1000px;
+    position: absolute;
+    top: 300px;
+    left: 500px;
+    z-index: 9;
+}
+
+.highlight-wp{
+    z-index: 9;
+    display: inline;
+    position: relative;
+    font-family: 'Montserrat', sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 2em;
+    background-color: rgb(0, 0, 0);
+}
+
+.highlight-wp2{
+    z-index: 9;
+    display: inline;
+    position: relative;
+    font-family: 'Montserrat', sans-serif;
+    color: rgb(0, 0, 0);
+    font-size: 1.9em;
+    background-color: rgb(255, 255, 255);
+}
+
+.get{
+    border: 0;
+    z-index: 9;
+    font-size:1.8em;
+    color: black;
+    background-color: #551A8B;
+    font-family: 'Montserrat', sans-serif;
+    margin: 20px 0px;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.get:hover {
+background-color: black;
+color:#551A8B;
+text-decoration: none;
+transition: 0.5s;
+}
+
+.test-bg{
+    height: 1200px;
+    width: 100%;
+    top: 300px;
+    left: 500px;
+    z-index: 9;
+    background-color:rgb(58, 30, 30);
+}
+
+.txt1 {
+    z-index: 10;
+    display: inline;
+    position: relative;
+    font-family: 'Montserrat', sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 3em;
+    top: 200px;
+    left: 590px;
+}
+
+.txt2 {
+    z-index: 10;
+    display: inline;
+    position: relative;
+    font-family: 'Montserrat', sans-serif;
+    color: rgb(0, 0, 0);
+    font-size: 3em;
+    top: 200px;
+    left: 600px;
+}
+
+.catalog2 {
+    max-height: 800px;
+    max-width: 1200px;
+    position: relative;
+    top: 300px;
+    left: 350px;
+    z-index: 9;
+}
+
+.mebel {
+    border-radius: 15px;
+    font-size: 1.5em;
+    padding: 100px;
+    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    z-index: 9;
+    margin: 25px 15px;
+    text-decoration: none;
+    display:inline-block;
+    transition: 0.5s;
+}
+
+.mebel:hover {
+    scale: 1.1;
+    transition: 0.5s;
+    color: rgb(162, 130, 238);
+}
+
+.mebel11 {
+    border-radius: 15px;
+    font-size: 1.5em;
+    padding: 100px;
+    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    z-index: 9;
+    margin: 25px 15px;
+    text-decoration: none;
+    display:inline-block;
+    transition: 0.5s;
+}
+
+.mebel11:hover {
+    scale: 1.1;
+    transition: 0.5s;
+    color: rgb(162, 130, 238);
+}
+
+.mebel12 {
+    border-radius: 15px;
+    font-size: 1.5em;
+    padding: 100px;
+    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    z-index: 9;
+    margin: 25px 15px;
+    text-decoration: none;
+    transition: 0.5s;
+    display:inline-block;
+}
+
+.mebel12:hover {
+    scale: 1.1;
+    transition: 0.5s;
+    color: rgb(162, 130, 238);
+}
+
+.mebel2 {
+    border-radius: 15px;
+    font-size: 1.5em;
+    padding: 100px;
+    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    z-index: 9;
+    margin: 25px 15px;
+    text-decoration: none;
+    display:inline-block;
+    left: 500px;
+    transition: 0.5s;
+}
+
+.mebel2:hover {
+    scale: 1.1;
+    transition: 0.5s;
+    color: rgb(162, 130, 238);
+}
+
+.mebel21 {
+    border-radius: 15px;
+    font-size: 1.5em;
+    padding: 100px;
+    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    z-index: 9;
+    margin: 25px 15px;
+    text-decoration: none;
+    display:inline-block;
+    left: 500px;
+    transition: 0.5s;
+}
+
+.mebel21:hover {
+    scale: 1.1;
+    transition: 0.5s;
+    color: rgb(162, 130, 238);
+}
+
+.mebel22 {
+    border-radius: 15px;
+    font-size: 1.5em;
+    padding: 100px;
+    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    z-index: 9;
+    margin: 25px 15px;
+    text-decoration: none;
+    display:inline-block;
+    left: 500px;
+    transition: 0.5s;
+}
+
+.mebel22:hover {
+    scale: 1.1;
+    transition: 0.5s;
+    color: rgb(162, 130, 238);
+}
+
+.catalog3{
+    text-decoration: none;
+    font-size: 2.7em;
+    display: inline-block;
+    position: relative;
+    top: 400px;
+    left: 760px;
+    border-radius: 10px;
+    border: 2px solid;
+    font-family: 'Montserrat', sans-serif;
+    padding: 5px;
+    transition: 0.5s;
+}
+
+.catalog3:hover{
+    color: rgb(162, 130, 238);
+    border-color: #551A8B;
+    background-color: #551A8B;
+    transition: 0.5s;
 }
