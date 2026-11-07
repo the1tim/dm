@@ -52,9 +52,9 @@ position: absolute;
 }
 
 .yourMID {
-    width: 3000px;
-    height: 1000px;
-    background-image: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    width: 1881px;
+    height: 735px;
+    background-image: url(./img-main/chatmost_ru_1794058575794.png);
 }
 
 .blue-filter {
@@ -62,8 +62,8 @@ position: absolute;
     background-color: #20202034;
     top: 0;
     left: 0;
-    width: 100%;
-    height: 1009px;
+    width: 1890px;
+    height: 743px;
     z-index: 8;
 }
 
@@ -159,13 +159,58 @@ transition: 0.5s;
     border-radius: 15px;
     font-size: 1.5em;
     padding: 100px;
-    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    background:
+        /* linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ), */
+        url(./img-main/кухня.jpg) center/cover;
+    font-family: 'Montserrat', sans-serif;
+    width: 150px;
+    text-align: center;
     z-index: 9;
     margin: 25px 15px;
     text-decoration: none;
     display:inline-block;
     transition: 0.5s;
 }
+
+/* .mebel {
+    position: relative;
+    border-radius: 15px;
+    font-size: 1.5em;
+    padding: 100px;
+    background: url(./img-main/кухня.jpg) center/cover;
+    font-family: 'Montserrat', sans-serif;
+    width: 150px;
+    text-align: center;
+    top: 130px;
+    z-index: 9;
+    margin: 25px 15px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.5s;
+    overflow: hidden;
+}
+
+.mebel__blur {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.15),
+        rgba(0, 0, 0, 0.65)
+    );
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    z-index: 1;
+}
+
+.mebel__text {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+} */
 
 .mebel:hover {
     scale: 1.1;
@@ -177,7 +222,10 @@ transition: 0.5s;
     border-radius: 15px;
     font-size: 1.5em;
     padding: 100px;
-    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    background: url(./img-main/прихожая.jpg) center/cover;
+    font-family: 'Montserrat', sans-serif;
+    width: 150px;
+    text-align: center;
     z-index: 9;
     margin: 25px 15px;
     text-decoration: none;
@@ -195,7 +243,10 @@ transition: 0.5s;
     border-radius: 15px;
     font-size: 1.5em;
     padding: 100px;
-    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    background: url(./img-main/стол.jpg) center/cover;
+    font-family: 'Montserrat', sans-serif;
+    width: 150px;
+    text-align: center;
     z-index: 9;
     margin: 25px 15px;
     text-decoration: none;
@@ -213,7 +264,10 @@ transition: 0.5s;
     border-radius: 15px;
     font-size: 1.5em;
     padding: 100px;
-    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    background: url(./img-main/шкаф.jpg) center/cover;
+    font-family: 'Montserrat', sans-serif;
+    width: 150px;
+    text-align: center;
     z-index: 9;
     margin: 25px 15px;
     text-decoration: none;
@@ -231,13 +285,17 @@ transition: 0.5s;
 .mebel21 {
     border-radius: 15px;
     font-size: 1.5em;
-    padding: 100px;
-    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    padding: 86px 100px;
+    background: url(./img-main/шкаф-купе.jpg) center/cover;
+    font-family: 'Montserrat', sans-serif;
+    width: 150px;
+    text-align: center;
     z-index: 9;
     margin: 25px 15px;
     text-decoration: none;
     display:inline-block;
-    left: 500px;
+    position: relative;
+    top: 13.5px;
     transition: 0.5s;
 }
 
@@ -251,7 +309,10 @@ transition: 0.5s;
     border-radius: 15px;
     font-size: 1.5em;
     padding: 100px;
-    background: url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    background: url(./img-main/стенка.jpg) center/cover;
+    font-family: 'Montserrat', sans-serif;
+    width: 150px;
+    text-align: center;
     z-index: 9;
     margin: 25px 15px;
     text-decoration: none;
@@ -293,7 +354,7 @@ transition: 0.5s;
     top: 300px;
     left: 500px;
     z-index: 9;
-    background:url(./de8287685357b683f39dbad9ab98ffdc.jpg);
+    background:url(./img-main/de8287685357b683f39dbad9ab98ffdc.jpg);
 }
 
 .consultatiytxt{
@@ -375,6 +436,7 @@ transition: 0.5s;
     left: 400px;
     color: rgb(255, 255, 255);
     text-decoration: none;
+    max-width: 200px;
 }
 
 .footerphone{
