@@ -54,7 +54,10 @@ position: absolute;
 .yourMID {
     width: 1881px;
     height: 735px;
-    background-image: url(./img-main/chatmost_ru_1794058575794.png);
+    background-image: url(./img-main/7d7af8ff-3d27-46dc-b99d-7b6aeaec1773.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .blue-filter {
@@ -155,62 +158,21 @@ transition: 0.5s;
     z-index: 9;
 }
 
-.mebel {
+
+
+ .mebel {
     border-radius: 15px;
     font-size: 1.5em;
-    padding: 100px;
     background:
-        /* linear-gradient(
-            rgba(0, 0, 0, 0.55),
-            rgba(0, 0, 0, 0.55)
-        ), */
-        url(./img-main/кухня.jpg) center/cover;
+    url(./img-main/кухня.jpg) center/cover;
     font-family: 'Montserrat', sans-serif;
-    width: 150px;
     text-align: center;
     z-index: 9;
     margin: 25px 15px;
     text-decoration: none;
     display:inline-block;
     transition: 0.5s;
-}
-
-/* .mebel {
-    position: relative;
-    border-radius: 15px;
-    font-size: 1.5em;
-    padding: 100px;
-    background: url(./img-main/кухня.jpg) center/cover;
-    font-family: 'Montserrat', sans-serif;
-    width: 150px;
-    text-align: center;
-    top: 130px;
-    z-index: 9;
-    margin: 25px 15px;
-    text-decoration: none;
-    display: inline-block;
-    transition: 0.5s;
-    overflow: hidden;
-}
-
-.mebel__blur {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        to bottom,
-        rgba(0, 0, 0, 0.15),
-        rgba(0, 0, 0, 0.65)
-    );
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
-    z-index: 1;
-}
-
-.mebel__text {
-    position: relative;
-    z-index: 2;
-    color: #fff;
-} */
+} 
 
 .mebel:hover {
     scale: 1.1;
@@ -218,13 +180,41 @@ transition: 0.5s;
     color: rgb(162, 130, 238);
 }
 
+.mebeltxt {
+    display: inline-block;
+    border-radius: 10px;
+    width: 150px;
+    padding: 100px;
+    color: #551A8B;
+    backdrop-filter: blur(8px);
+    transition: 0.5s;
+}
+
+.mebeltxt:hover {
+    color: rgb(162, 130, 238);
+    transition: 0.5s;
+}
+
+.mebeltxt2 {
+    display: inline-block;
+    border-radius: 10px;
+    width: 150px;
+    padding: 86px 100px;
+    color: #551A8B;
+    backdrop-filter: blur(8px);
+    transition: 0.5s;
+}
+
+.mebeltxt2:hover {
+    color: rgb(162, 130, 238);
+    transition: 0.5s;
+}
+
 .mebel11 {
     border-radius: 15px;
     font-size: 1.5em;
-    padding: 100px;
     background: url(./img-main/прихожая.jpg) center/cover;
     font-family: 'Montserrat', sans-serif;
-    width: 150px;
     text-align: center;
     z-index: 9;
     margin: 25px 15px;
@@ -242,10 +232,8 @@ transition: 0.5s;
 .mebel12 {
     border-radius: 15px;
     font-size: 1.5em;
-    padding: 100px;
     background: url(./img-main/стол.jpg) center/cover;
     font-family: 'Montserrat', sans-serif;
-    width: 150px;
     text-align: center;
     z-index: 9;
     margin: 25px 15px;
@@ -263,10 +251,8 @@ transition: 0.5s;
 .mebel2 {
     border-radius: 15px;
     font-size: 1.5em;
-    padding: 100px;
     background: url(./img-main/шкаф.jpg) center/cover;
     font-family: 'Montserrat', sans-serif;
-    width: 150px;
     text-align: center;
     z-index: 9;
     margin: 25px 15px;
@@ -285,10 +271,8 @@ transition: 0.5s;
 .mebel21 {
     border-radius: 15px;
     font-size: 1.5em;
-    padding: 86px 100px;
     background: url(./img-main/шкаф-купе.jpg) center/cover;
     font-family: 'Montserrat', sans-serif;
-    width: 150px;
     text-align: center;
     z-index: 9;
     margin: 25px 15px;
@@ -308,10 +292,8 @@ transition: 0.5s;
 .mebel22 {
     border-radius: 15px;
     font-size: 1.5em;
-    padding: 100px;
     background: url(./img-main/стенка.jpg) center/cover;
     font-family: 'Montserrat', sans-serif;
-    width: 150px;
     text-align: center;
     z-index: 9;
     margin: 25px 15px;
@@ -354,7 +336,10 @@ transition: 0.5s;
     top: 300px;
     left: 500px;
     z-index: 9;
-    background:url(./img-main/de8287685357b683f39dbad9ab98ffdc.jpg);
+    background:url(./img-main/a153920a10d7bdb6854738be2c5d3269.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .consultatiytxt{
@@ -391,8 +376,9 @@ transition: 0.5s;
     font-family: 'Montserrat', sans-serif;
     font-size: 1.5em;
     position: relative;
-    top: 350px;
+    top: 400px;
     left: -579px;
+    padding: 50px 0px;
 }
 
 .send{
@@ -402,7 +388,7 @@ transition: 0.5s;
     font-family: 'Montserrat', sans-serif;
     font-size: 2em;
     position: relative;
-    top: 450px;
+    top: 525px;
     left: -868px;
     padding: 25px 37px;
     transition: 0.5s;
@@ -454,6 +440,23 @@ transition: 0.5s;
     color: rgb(162, 130, 238);
     transition: 0.5s;
 }
+
+.footeremail{
+    top: -90px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2em;
+    position: relative;
+    left: 235px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.footeremail:hover{
+    color: rgb(162, 130, 238);
+    transition: 0.5s;
+}
+
 
 .catalogfooter{
     font-family: 'Montserrat', sans-serif;
