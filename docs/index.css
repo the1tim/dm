@@ -26,8 +26,6 @@ a {
     min-height: 100vh;
 }
 
-/* Шапка */
-
 .headerHUD {
     position: sticky;
     top: 0;
@@ -87,8 +85,6 @@ a {
 #phone:hover {
     color: rgb(162, 130, 238);
 }
-
-/* Первый экран */
 
 .yourMID {
     position: relative;
@@ -154,8 +150,6 @@ a {
     color: #551A8B;
     background-color: #000;
 }
-
-/* Каталог */
 
 .test-bg {
     padding: 70px 20px 90px;
@@ -225,8 +219,7 @@ a {
     background-image: url(./img-main/кухня.jpg);
 }
 
-.mebeltxt,
-.mebeltxt2 {
+.mebeltxt {
     display: inline-block;
     width: 100%;
     min-height: 100%;
@@ -265,8 +258,6 @@ a {
     border-color: #551A8B;
     background-color: #551A8B;
 }
-
-/* Форма */
 
 .consultatiy {
     padding: 70px 20px;
@@ -332,8 +323,6 @@ a {
     color: wheat;
     background-color: #000;
 }
-
-/* Футер */
 
 .footer {
     padding: 45px 20px;
@@ -426,8 +415,6 @@ a {
     background-color: rgba(255, 255, 255, .25);
 }
 
-/* Планшеты */
-
 @media (max-width: 900px) {
     .headerHUD {
         flex-wrap: wrap;
@@ -513,8 +500,6 @@ a {
         height: 90px;
     }
 }
-
-/* Очень маленькие экраны */
 
 @media (max-width: 360px) {
     .header-nav {
