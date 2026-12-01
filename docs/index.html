@@ -1,110 +1,143 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="index.css">
-    <title>Document</title>
+    <title>Мебвит — мебель</title>
 </head>
 <body>
-<div>
+<div class="page">
+
     <header class="headerHUD">
-        <img src="./img-main/мебвит лого4.png" alt="" id="imgheader"> <!-- https://chatmost.ru/generate-images-neural?ysclid=mw6f0qslcu155993874 лучшая нейросетка бесплатная https://deepchat.ru/create-image-ai?ysclid=mwgjhnfytg45341925 -->
-        <h1 class="headerHUDtxt">Мебвит</h1>
-        <a href="#" class="catalog">КАТАЛОГ</a>
-        <a href="./about us/about.html" class="catalog" style="margin: 35px 915px;">О НАС</a>
-        <a href="#" class="catalog" style="margin: 35px 1050px;">КОНТАКТЫ</a>
-        <a id="phone" href="tel:8259527606">+375 25 952-76-06</a>
+        <a href="#" class="brand">
+            <img src="./img-main/мебвит лого4.png" alt="Логотип Мебвит" id="imgheader">
+            <h1 class="headerHUDtxt">Мебвит</h1>
+        </a>
+
+        <nav class="header-nav">
+            <a href="#" class="catalog">КАТАЛОГ</a>
+            <a href="./about us/about.html" class="catalog">О НАС</a>
+            <a href="#" class="catalog">КОНТАКТЫ</a>
+        </nav>
+
+        <a id="phone" href="tel:+375259527606">+375 25 952-76-06</a>
     </header>
 
-    <div class="yourMID">
-        <div class="blue-filter"></div>
-        <div class="highlight-block">
-            <div class="highlight-wp">
+    <main>
+        <section class="yourMID">
+            <div class="blue-filter"></div>
+
+            <div class="highlight-block">
                 <h1 class="highlight-wp">ТВОЯ НОВАЯ МЕБЕЛЬ</h1>
-            </div>
-            <br>
-            <div class="highlight-wp2">
                 <h1 class="highlight-wp2">С СКИДКОЙ до №%</h1>
-            </div>
-            <br>
-            <div class="highlight-wp">
                 <h1 class="highlight-wp">УЖЕ У ТВОЙ ДВЕРИ!</h1>
+
+                <a href="./about us/about.html" class="get">
+                    ЗАБРАТЬ МЕБЕЛЬ С КРУПНЕЙШЕЙ СКИДКОЙ
+                </a>
             </div>
-            <br>
-                <a href="./about us/about.html" class="get">ЗАБРАТЬ МЕБЕЛЬ С КРУПНЕЙШЕЙ СКИДКОЙ</a>
-        </div>
-    </div>
+        </section>
 
-    <div class="test-bg">
-        <h1 class="txt1">ВЫБЕРИТЕ</h1>
-        <h1 class="txt2">СВОЮ МЕБЕЛЬ</h1> 
+        <section class="test-bg">
+            <h1 class="catalog-title">
+                <span class="txt1">ВЫБЕРИТЕ</span>
+                <span class="txt2">СВОЮ МЕБЕЛЬ</span>
+            </h1>
 
-        <div class="catalog2">
-            <a href="#" class="mebel"><span class="mebeltxt">КУХНИ</span></a>
-            <a href="#" class="mebel11"><span class="mebeltxt">ПРИХОЖИЕ</span></a>
-            <a href="#" class="mebel12"><span class="mebeltxt">СТОЛЫ</span></a>
-            <a href="#" class="mebel2"><span class="mebeltxt">ШКАФЫ</span></a>
-            <a href="#" class="mebel21"><span class="mebeltxt2">ШКАФЫ-КУПЕ</span></a>
-            <a href="#" class="mebel22"><span class="mebeltxt">СТЕНКИ</span></a>
-        </div>
-        <a href="#" class="catalog3">ВЕСЬ КАТАЛОГ</a>
-    </div>
+            <div class="catalog2">
+                <a href="#" class="mebel">
+                    <span class="mebeltxt">КУХНИ</span>
+                </a>
 
-    <!-- <div class="consultatiy" id="consultatiy">
-        <h1 class="consultatiytxt">ПРОКОНСУЛЬТИРУЙТЕСЬ СЕЙЧАС</h1>
-        <input type="text" placeholder="ФИО" class="consultatiyinput">
-        <input type="text" placeholder="НОМЕР" class="consultatiyinput2">
-        <input type="text" placeholder="ОПИШИТЕ ВАШ ЗАКАЗ" class="consultatiyinput3">
-        <button class="send">ОТПРАВИТЬ</button>
-    </div> -->
+                <a href="#" class="mebel mebel11">
+                    <span class="mebeltxt">ПРИХОЖИЕ</span>
+                </a>
 
-    <div>
-            <form action="https://formsubmit.co/thethistim@gmail.com" method="POST"
-  class="consultatiy"
->
-<h1 class="consultatiytxt">ПРОКОНСУЛЬТИРУЙТЕСЬ СЕЙЧАС</h1>
+                <a href="#" class="mebel mebel12">
+                    <span class="mebeltxt">СТОЛЫ</span>
+                </a>
 
-  <input
-    class="consultatiyinput"
-    type="text"
-    name="Имя"
-    placeholder="Ваше имя"
-    required
-  >
+                <a href="#" class="mebel mebel2">
+                    <span class="mebeltxt">ШКАФЫ</span>
+                </a>
 
-  <input
-    class="consultatiyinput2"
-    type="tel"
-    name="Телефон"
-    placeholder="Ваш телефон"
-    required
-  >
+                <a href="#" class="mebel mebel22">
+                    <span class="mebeltxt">СТЕНКИ</span>
+                </a>
+            </div>
 
-  <textarea
-    class="consultatiyinput3"
-    name="Сообщение"
-    placeholder="Ваше сообщение"
-    required
-  ></textarea>
+            <a href="#" class="catalog3">ВЕСЬ КАТАЛОГ</a>
+        </section>
 
-  <button class="send" type="submit">отправить</button>
+        <section class="consultatiy">
+            <form
+                action="https://formsubmit.co/thethistim@gmail.com"
+                method="POST"
+                class="consultatiy-form"
+            >
+                <h1 class="consultatiytxt">ПРОКОНСУЛЬТИРУЙТЕСЬ СЕЙЧАС</h1>
 
-  <!-- Необязательно: куда отправить пользователя после отправки d-->
-  <input type="hidden" name="_next" value="https://the1tim.github.io/dm/">
-</form>
-    </div>
+                <input
+                    class="consultatiyinput"
+                    type="text"
+                    name="Имя"
+                    placeholder="Ваше имя"
+                    required
+                >
 
+                <input
+                    class="consultatiyinput"
+                    type="tel"
+                    name="Телефон"
+                    placeholder="Ваш телефон"
+                    required
+                >
+
+                <textarea
+                    class="consultatiyinput consultatiyinput3"
+                    name="Сообщение"
+                    placeholder="Ваше сообщение"
+                    required
+                ></textarea>
+
+                <button class="send" type="submit">ОТПРАВИТЬ</button>
+
+                <input
+                    type="hidden"
+                    name="_next"
+                    value="https://the1tim.github.io/dm/"
+                >
+            </form>
+        </section>
+    </main>
 
     <footer class="footer">
-        <img src="./img-main/мебвит лого4.png" alt="" class="imgfooter">
-        <p class="footertxt">Проспект Фрунзе 77Л-2 к.224</p>
-        <a href="tel:8259527606" class="footerphone">+375 25 952-76-06</a>
-        <a href="mailto:mebvit1@yandex.by" class="footeremail">mebvit1@yandex.by</a>
-        <a href="#" class="catalogfooter">КАТАЛОГ</a>
-        <a href="./about us/index.html" class="catalogfooter">О НАС</a>
-        <a href="#" class="catalogfooter">КОНТАКТЫ</a>
-        <a href="#top" class="scroll-top-button"><img src="./img-main/Up arrow.png" alt=""></a>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img
+                    src="./img-main/мебвит лого4.png"
+                    alt="Логотип Мебвит"
+                    class="imgfooter"
+                >
+                <p class="footertxt">Проспект Фрунзе 77Л-2 к.224</p>
+            </div>
+
+            <div class="footer-contacts">
+                <a href="tel:+375259527606" class="footerphone">+375 25 952-76-06</a>
+                <a href="mailto:mebvit1@yandex.by" class="footeremail">mebvit1@yandex.by</a>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="#" class="catalogfooter">КАТАЛОГ</a>
+                <a href="./about us/index.html" class="catalogfooter">О НАС</a>
+                <a href="#" class="catalogfooter">КОНТАКТЫ</a>
+            </nav>
+
+            <a href="#top" class="scroll-top-button" aria-label="Наверх">
+                <img src="./img-main/Up arrow.png" alt="Наверх">
+            </a>
+        </div>
     </footer>
 
 </div>

@@ -1,59 +1,99 @@
-.headerHUD{
-    background-color: rgb(39, 31, 31);
-    width: 3000px;
-    height: 100px;
-    position: fixed;
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #fff;
+    color: #000;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+.page {
+    min-height: 100vh;
+}
+
+/* Шапка */
+
+.headerHUD {
+    position: sticky;
     top: 0;
     z-index: 100;
     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    min-height: 80px;
+    padding: 10px 20px;
+    background-color: rgb(39, 31, 31);
 }
 
-#imgheader{
-width: 70px;
-height: 70px;
-padding: 15px 350px;
-position: absolute;
-}
-
-.headerHUDtxt{
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    margin: 30px 440px;
-    color: white;
-}
-
-.catalog{
-    position: absolute;
-    z-index: 11;
-    color: white;
-    text-decoration: none;
-    font-size: 1.3em;
-    margin: 35px 750px;
-    transition: 0.5s;
-}
-
-    .catalog:hover{
-        transition: 0.5s;
-        color: rgb(162, 130, 238);
-    }
-
-#phone{
-    position: absolute;
+.brand {
     display: flex;
-    z-index: 11;
-    color: white;
-    text-decoration: none;
-    font-size: 1.5em;
-    margin: 35px 1399px;
+    align-items: center;
+    gap: 12px;
 }
 
-#phone:hover{
-        transition: 0.5s;
-        color: rgb(162, 130, 238);
+#imgheader {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
 }
+
+.headerHUDtxt {
+    margin: 0;
+    font-size: clamp(20px, 4vw, 32px);
+    color: #fff;
+    white-space: nowrap;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(10px, 2vw, 30px);
+}
+
+.catalog {
+    color: #fff;
+    font-size: clamp(14px, 2vw, 20px);
+    white-space: nowrap;
+    transition: color .3s ease;
+}
+
+.catalog:hover {
+    color: rgb(162, 130, 238);
+}
+
+#phone {
+    color: #fff;
+    font-size: clamp(14px, 2vw, 22px);
+    white-space: nowrap;
+    transition: color .3s ease;
+}
+
+#phone:hover {
+    color: rgb(162, 130, 238);
+}
+
+/* Первый экран */
 
 .yourMID {
-    width: 1889px;
-    height: 735px;
+    position: relative;
+    min-height: 620px;
+    padding: 120px 20px 60px;
     background-image: url(./img-main/7d7af8ff-3d27-46dc-b99d-7b6aeaec1773.png);
     background-size: cover;
     background-position: center;
@@ -62,459 +102,432 @@ position: absolute;
 
 .blue-filter {
     position: absolute;
-    background-color: #20202034;
-    top: 0;
-    left: 0;
-    width: 1897px;
-    height: 743px;
-    z-index: 8;
+    inset: 0;
+    background-color: rgba(32, 32, 32, .2);
 }
 
-.highlight-block{
-    max-height: 600px;
-    max-width: 1000px;
-    position: absolute;
-    top: 300px;
-    left: 500px;
-    z-index: 9;
-}
-
-.highlight-wp{
-    z-index: 9;
-    display: inline;
+.highlight-block {
     position: relative;
-    font-family: 'Montserrat', sans-serif;
-    color: rgb(255, 255, 255);
-    font-size: 2em;
-    background-color: rgb(0, 0, 0);
+    z-index: 9;
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
 }
 
-.highlight-wp2{
-    z-index: 9;
+.highlight-wp,
+.highlight-wp2 {
+    margin: 0;
     display: inline;
-    position: relative;
-    font-family: 'Montserrat', sans-serif;
-    color: rgb(0, 0, 0);
-    font-size: 1.9em;
-    background-color: rgb(255, 255, 255);
+    font-size: clamp(22px, 5vw, 44px);
+    line-height: 1.25;
+    padding: 4px 10px;
 }
 
-.get{
-    border: 0;
-    z-index: 9;
-    font-size:1.8em;
-    color: black;
+.highlight-wp {
+    color: #fff;
+    background-color: #000;
+}
+
+.highlight-wp2 {
+    color: #000;
+    background-color: #fff;
+}
+
+.get {
+    margin-top: 18px;
+    display: inline-block;
+    max-width: 100%;
+    padding: 14px 20px;
+    border-radius: 6px;
+    font-size: clamp(14px, 2.5vw, 24px);
+    font-weight: 600;
+    text-align: center;
+    color: #000;
     background-color: #551A8B;
-    font-family: 'Montserrat', sans-serif;
-    margin: 20px 0px;
-    text-decoration: none;
-    transition: 0.5s;
+    transition: background-color .3s ease, color .3s ease;
 }
 
 .get:hover {
-background-color: black;
-color:#551A8B;
-text-decoration: none;
-transition: 0.5s;
+    color: #551A8B;
+    background-color: #000;
 }
 
-.test-bg{
-    height: 1200px;
-    width: 100%;
-    top: 300px;
-    left: 500px;
-    z-index: 9;
-    background-color:rgb(58, 30, 30);
+/* Каталог */
+
+.test-bg {
+    padding: 70px 20px 90px;
+    background-color: rgb(58, 30, 30);
+}
+
+.catalog-title {
+    margin: 0 0 45px;
+    text-align: center;
+    font-size: clamp(28px, 6vw, 56px);
+    line-height: 1.15;
 }
 
 .txt1 {
-    z-index: 10;
-    display: inline;
-    position: relative;
-    font-family: 'Montserrat', sans-serif;
-    color: rgb(255, 255, 255);
-    font-size: 3em;
-    top: 200px;
-    left: 590px;
+    display: block;
+    color: #fff;
 }
 
 .txt2 {
-    z-index: 10;
-    display: inline;
-    position: relative;
-    font-family: 'Montserrat', sans-serif;
-    color: rgb(0, 0, 0);
-    font-size: 3em;
-    top: 200px;
-    left: 600px;
+    display: block;
+    color: #000;
 }
 
 .catalog2 {
-    max-height: 800px;
     max-width: 1200px;
-    position: relative;
-    top: 300px;
-    left: 350px;
-    z-index: 9;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
 }
 
-
-
- .mebel {
+.mebel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
     border-radius: 15px;
-    font-size: 1.5em;
-    background:
-    url(./img-main/кухня.jpg) center/cover;
-    font-family: 'Montserrat', sans-serif;
-    text-align: center;
-    z-index: 9;
-    margin: 25px 15px;
-    text-decoration: none;
-    display:inline-block;
-    transition: 0.5s;
-} 
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: transform .3s ease;
+}
 
 .mebel:hover {
-    scale: 1.1;
-    transition: 0.5s;
-    color: rgb(162, 130, 238);
-}
-
-.mebeltxt {
-    display: inline-block;
-    border-radius: 10px;
-    width: 150px;
-    padding: 100px;
-    color: #551A8B;
-    backdrop-filter: blur(8px);
-    transition: 0.5s;
-}
-
-.mebeltxt:hover {
-    color: rgb(162, 130, 238);
-    transition: 0.5s;
-}
-
-.mebeltxt2 {
-    display: inline-block;
-    border-radius: 10px;
-    width: 150px;
-    padding: 86px 100px;
-    color: #551A8B;
-    backdrop-filter: blur(8px);
-    transition: 0.5s;
-}
-
-.mebeltxt2:hover {
-    color: rgb(162, 130, 238);
-    transition: 0.5s;
+    transform: scale(1.03);
 }
 
 .mebel11 {
-    border-radius: 15px;
-    font-size: 1.5em;
-    background: url(./img-main/прихожая.jpg) center/cover;
-    font-family: 'Montserrat', sans-serif;
-    text-align: center;
-    z-index: 9;
-    margin: 25px 15px;
-    text-decoration: none;
-    display:inline-block;
-    transition: 0.5s;
-}
-
-.mebel11:hover {
-    scale: 1.1;
-    transition: 0.5s;
-    color: rgb(162, 130, 238);
+    background-image: url(./img-main/прихожая.jpg);
 }
 
 .mebel12 {
-    border-radius: 15px;
-    font-size: 1.5em;
-    background: url(./img-main/стол.jpg) center/cover;
-    font-family: 'Montserrat', sans-serif;
-    text-align: center;
-    z-index: 9;
-    margin: 25px 15px;
-    text-decoration: none;
-    transition: 0.5s;
-    display:inline-block;
-}
-
-.mebel12:hover {
-    scale: 1.1;
-    transition: 0.5s;
-    color: rgb(162, 130, 238);
+    background-image: url(./img-main/стол.jpg);
 }
 
 .mebel2 {
-    border-radius: 15px;
-    font-size: 1.5em;
-    background: url(./img-main/шкаф.jpg) center/cover;
-    font-family: 'Montserrat', sans-serif;
-    text-align: center;
-    z-index: 9;
-    margin: 25px 15px;
-    text-decoration: none;
-    display:inline-block;
-    left: 500px;
-    transition: 0.5s;
-}
-
-.mebel2:hover {
-    scale: 1.1;
-    transition: 0.5s;
-    color: rgb(162, 130, 238);
-}
-
-.mebel21 {
-    border-radius: 15px;
-    font-size: 1.5em;
-    background: url(./img-main/шкаф-купе.jpg) center/cover;
-    font-family: 'Montserrat', sans-serif;
-    text-align: center;
-    z-index: 9;
-    margin: 25px 15px;
-    text-decoration: none;
-    display:inline-block;
-    position: relative;
-    top: 13.5px;
-    transition: 0.5s;
-}
-
-.mebel21:hover {
-    scale: 1.1;
-    transition: 0.5s;
-    color: rgb(162, 130, 238);
+    background-image: url(./img-main/шкаф.jpg);
 }
 
 .mebel22 {
-    border-radius: 15px;
-    font-size: 1.5em;
-    background: url(./img-main/стенка.jpg) center/cover;
-    font-family: 'Montserrat', sans-serif;
-    text-align: center;
-    z-index: 9;
-    margin: 25px 15px;
-    text-decoration: none;
-    display:inline-block;
-    left: 500px;
-    transition: 0.5s;
+    background-image: url(./img-main/стенка.jpg);
 }
 
-.mebel22:hover {
-    scale: 1.1;
-    transition: 0.5s;
+.mebel:not(.mebel11):not(.mebel12):not(.mebel2):not(.mebel21):not(.mebel22) {
+    background-image: url(./img-main/кухня.jpg);
+}
+
+.mebeltxt,
+.mebeltxt2 {
+    display: inline-block;
+    width: 100%;
+    min-height: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: clamp(18px, 3vw, 26px);
+    font-weight: 600;
+    text-align: center;
+    color: #551A8B;
+    background-color: rgba(255, 255, 255, .25);
+    backdrop-filter: blur(8px);
+    transition: color .3s ease;
+}
+
+.mebeltxt:hover,
+.mebeltxt2:hover {
     color: rgb(162, 130, 238);
 }
 
-.catalog3{
-    text-decoration: none;
-    font-size: 2.7em;
-    display: inline-block;
-    position: relative;
-    top: 400px;
-    left: 760px;
+.catalog3 {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 50px auto 0;
+    padding: 12px 24px;
+    border: 2px solid currentColor;
     border-radius: 10px;
-    border: 2px solid;
-    font-family: 'Montserrat', sans-serif;
-    padding: 5px;
-    transition: 0.5s;
+    font-size: clamp(18px, 3.5vw, 34px);
+    text-align: center;
+    color: #fff;
+    transition: color .3s ease, background-color .3s ease, border-color .3s ease;
 }
 
-.catalog3:hover{
+.catalog3:hover {
     color: rgb(162, 130, 238);
     border-color: #551A8B;
     background-color: #551A8B;
-    transition: 0.5s;
 }
 
-.consultatiy{
-    height: 800px;
-    width: 100%;
-    top: 300px;
-    left: 500px;
-    z-index: 9;
-    background:url(./img-main/deepchat_ru_1795871501600.png);
+/* Форма */
+
+.consultatiy {
+    padding: 70px 20px;
+    background-image: url(./img-main/deepchat_ru_1795871501600.png);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
-.consultatiytxt{
-    margin: 0;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 2.5em;
-    display: inline-block;
-    position: relative;
-    left: 550px;
-    color: rgb(0, 0, 0);
+.consultatiy-form {
+    max-width: 620px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
 }
 
-.consultatiyinput{
-    background-color: rgba(255, 255, 255, 0.548);
-    color: rgba(0, 0, 0, 0.548);
+.consultatiytxt {
+    margin: 0 0 10px;
+    font-size: clamp(24px, 5vw, 42px);
+    text-align: center;
+    color: #000;
+}
+
+.consultatiyinput {
+    width: 100%;
+    padding: 16px;
     border: 0;
-    margin: 0;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1.5em;
-    position: relative;
-    top: 239px;
-    left: 29px;
-    transition: 0.5s;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 17px;
+    color: #000;
+    background-color: rgba(255, 255, 255, .75);
+    transition: background-color .3s ease;
 }
 
-.consultatiyinput:hover{
-    transition: 0.5s;
-    color: black;
-    background-color: white;
+.consultatiyinput3 {
+    min-height: 140px;
+    resize: vertical;
 }
 
-.consultatiyinput2{
-    margin: 0;
-    background-color: rgba(255, 255, 255, 0.548);
-    color: rgba(0, 0, 0, 0.548);
+.consultatiyinput:hover,
+.consultatiyinput:focus {
+    background-color: #fff;
+    outline: none;
+}
+
+.send {
+    align-self: center;
+    padding: 16px 36px;
     border: 0;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1.5em;
-    position: relative;
-    top: 305px;
-    left: -270px;
-    transition: 0.5s;
-}
-
-.consultatiyinput2:hover{
-    transition: 0.5s;
-    color: black;
-    background-color: white;
-}
-
-.consultatiyinput3{
-    margin: 0;
-    background-color: rgba(255, 255, 255, 0.548);
-    color: rgba(0, 0, 0, 0.548);
-    border: 0;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1.5em;
-    position: relative;
-    top: 488px;
-    left: -570px;
-    padding: 50px 0px;
-    transition: 0.5s;
-    width: 296px;
-}
-
-.consultatiyinput3:hover{
-    transition: 0.5s;
-    color: black;
-    background-color: white;
-}
-
-.send{
-    background-color: rgba(22, 22, 22, 0.301);
-    color: white;
-    border: 0;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 2em;
-    position: relative;
-    top: 560px;
-    left: -835px;
-    padding: 25px 37px;
-    transition: 0.5s;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: clamp(16px, 3vw, 24px);
+    font-weight: 600;
+    color: #fff;
+    background-color: rgba(22, 22, 22, .75);
     cursor: pointer;
+    transition: background-color .3s ease, color .3s ease;
 }
 
-.send:hover{
+.send:hover {
     color: wheat;
-    background-color: black;
-    transition: 0.5s;
+    background-color: #000;
 }
 
-.footer{
+/* Футер */
+
+.footer {
+    padding: 45px 20px;
     background-color: rgb(20, 20, 20);
-    height: 350px;
+    color: #fff;
 }
 
-.imgfooter{
-    width: 125px;
-    height: 125px;
-    position: relative;
-    top: 115px;
-    left: 245px;
-    height: 150px;
-    width: 150px;
+.footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    align-items: center;
+    text-align: center;
 }
 
-.footertxt{
-    top: -50px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1.4em;
-    position: relative;
-    left: 400px;
-    color: rgb(255, 255, 255);
-    text-decoration: none;
-    max-width: 200px;
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
 }
 
-.footerphone{
-    top: -50px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1.4em;
-    position: relative;
-    left: 400px;
-    color: rgb(255, 255, 255);
-    text-decoration: none;
-    transition: 0.5s;
+.imgfooter {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
 }
 
-.footerphone:hover{
+.footertxt {
+    margin: 0;
+    font-size: 17px;
+    color: #fff;
+}
+
+.footer-contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footerphone,
+.footeremail {
+    color: #fff;
+    font-size: 17px;
+    transition: color .3s ease;
+}
+
+.footerphone:hover,
+.footeremail:hover {
     color: rgb(162, 130, 238);
-    transition: 0.5s;
 }
 
-.footeremail{
-    top: -90px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1.4em;
-    position: relative;
-    left: 205px;
-    color: rgb(255, 255, 255);
-    text-decoration: none;
-    transition: 0.5s;
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 25px;
 }
 
-.footeremail:hover{
+.catalogfooter {
+    color: #fff;
+    font-size: clamp(16px, 3vw, 22px);
+    transition: color .3s ease;
+}
+
+.catalogfooter:hover {
     color: rgb(162, 130, 238);
-    transition: 0.5s;
-}
-
-
-.catalogfooter{
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1.9em;
-    position: relative;
-    left: 350px;
-    color: rgb(255, 255, 255);
-    text-decoration: none;
-    transition: 0.5s;
-    margin: 0px 40px;
-    top: -100px;
-}
-
-.catalogfooter:hover{
-        color: rgb(162, 130, 238);
-    transition: 0.5s;
 }
 
 .scroll-top-button {
-    position: relative;
-    color: black;
-    width: 50px;
-    height: 50px;
-    border: 0;
-    font-size: 20px;
-    text-decoration: none;
-    top: -83px;
-    left: 600px;
+    justify-self: center;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, .12);
+    transition: background-color .3s ease;
+}
+
+.scroll-top-button img {
+    width: 26px;
+    height: 26px;
+}
+
+.scroll-top-button:hover {
+    background-color: rgba(255, 255, 255, .25);
+}
+
+/* Планшеты */
+
+@media (max-width: 900px) {
+    .headerHUD {
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 8px;
+    }
+
+    .brand {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .yourMID {
+        min-height: 520px;
+        padding-top: 150px;
+    }
+
+    .highlight-block {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+/* Телефоны */
+
+@media (max-width: 640px) {
+    .headerHUD {
+        padding: 10px 12px;
+    }
+
+    .header-nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .catalog,
+    #phone {
+        font-size: 14px;
+    }
+
+    .yourMID {
+        min-height: 460px;
+        padding: 130px 14px 45px;
+    }
+
+    .highlight-wp,
+    .highlight-wp2 {
+        font-size: 20px;
+    }
+
+    .get {
+        width: 100%;
+    }
+
+    .test-bg {
+        padding: 50px 14px 60px;
+    }
+
+    .catalog2 {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .mebel {
+        min-height: 190px;
+    }
+
+    .consultatiy {
+        padding: 50px 14px;
+    }
+
+    .consultatiyinput {
+        font-size: 16px;
+    }
+
+    .footer-inner {
+        gap: 20px;
+    }
+
+    .imgfooter {
+        width: 90px;
+        height: 90px;
+    }
+}
+
+/* Очень маленькие экраны */
+
+@media (max-width: 360px) {
+    .header-nav {
+        gap: 8px;
+    }
+
+    .catalog,
+    #phone {
+        font-size: 13px;
+    }
+
+    .highlight-wp,
+    .highlight-wp2 {
+        font-size: 18px;
+    }
 }
