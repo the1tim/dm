@@ -7,22 +7,36 @@
     <title>Мебвит — мебель</title>
 </head>
 <body>
-<div class="page">
+    <div class="page" id="top">
 
-    <header class="headerHUD">
-        <a href="#" class="brand">
-            <img src="./img-main/мебвит лого4.png" alt="Логотип Мебвит" id="imgheader">
-            <h1 class="headerHUDtxt">Мебвит</h1>
-        </a>
+<header class="headerHUD">
+    <a href="#" class="brand">
+        <img src="./img-main/мебвит лого4.png" alt="Логотип Мебвит" id="imgheader">
+        <h1 class="headerHUDtxt">Мебвит</h1>
+    </a>
 
-        <nav class="header-nav">
-            <a href="#" class="catalog">КАТАЛОГ</a>
-            <a href="./about us/about.html" class="catalog">О НАС</a>
-            <a href="#" class="catalog">КОНТАКТЫ</a>
-        </nav>
+    <nav class="header-nav">
+        <a href="#" class="catalog">КАТАЛОГ</a>
+        <a href="./about-us/about.html" class="catalog">О НАС</a>
+        <a href="./contacts/contacts.html" class="catalog">КОНТАКТЫ</a>
+    </nav>
 
+    <div class="header-contact">
         <a id="phone" href="tel:+375259527606">+375 25 952-76-06</a>
-    </header>
+
+        <div class="socials">
+            <a href="viber://chat?number=%2B375259527606" class="social social-wb" target="_blank" rel="noopener" aria-label="Viber">
+                <img src="./img-main/viber.svg" alt="Viber">
+            </a>
+            <a href="https://t.me/username" class="social social-tg" target="_blank" rel="noopener" aria-label="Telegram">
+                <img src="./img-main/telegram.svg" alt="Telegram">
+            </a>
+            <a href="https://wa.me/375259527606" class="social social-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <img src="./img-main/whatsapp.svg" alt="WhatsApp">
+            </a>
+        </div>
+    </div>
+</header>
 
     <main>
         <section class="yourMID">
@@ -33,7 +47,7 @@
                 <h1 class="highlight-wp2">С СКИДКОЙ до №%</h1>
                 <h1 class="highlight-wp">УЖЕ У ТВОЙ ДВЕРИ!</h1>
 
-                <a href="./about us/about.html" class="get">
+                <a href="./about-us/about.html" class="get">
                     ЗАБРАТЬ МЕБЕЛЬ С КРУПНЕЙШЕЙ СКИДКОЙ
                 </a>
             </div>
@@ -45,27 +59,23 @@
                 <span class="txt2">СВОЮ МЕБЕЛЬ</span>
             </h1>
 
-            <div class="catalog2">
-                <a href="#" class="mebel">
-                    <span class="mebeltxt">КУХНИ</span>
-                </a>
-
-                <a href="#" class="mebel mebel11">
-                    <span class="mebeltxt">ПРИХОЖИЕ</span>
-                </a>
-
-                <a href="#" class="mebel mebel12">
-                    <span class="mebeltxt">СТОЛЫ</span>
-                </a>
-
-                <a href="#" class="mebel mebel2">
-                    <span class="mebeltxt">ШКАФЫ</span>
-                </a>
-
-                <a href="#" class="mebel mebel22">
-                    <span class="mebeltxt">СТЕНКИ</span>
-                </a>
-            </div>
+<div class="catalog2">
+    <a href="#" class="mebel" data-gallery="kitchen">
+        <span class="mebeltxt">КУХНИ</span>
+    </a>
+    <a href="#" class="mebel mebel11" data-gallery="hall">
+        <span class="mebeltxt">ПРИХОЖИЕ</span>
+    </a>
+    <a href="#" class="mebel mebel12" data-gallery="tables">
+        <span class="mebeltxt">СТОЛЫ</span>
+    </a>
+    <a href="#" class="mebel mebel2" data-gallery="wardrobes">
+        <span class="mebeltxt">ШКАФЫ</span>
+    </a>
+    <a href="#" class="mebel mebel22" data-gallery="walls">
+        <span class="mebeltxt">СТЕНКИ</span>
+    </a>
+</div>
 
             <a href="#" class="catalog3">ВЕСЬ КАТАЛОГ</a>
         </section>
@@ -114,32 +124,105 @@
 
     <footer class="footer">
         <div class="footer-inner">
-            <div class="footer-brand">
+            <a href="#" class="footer-brand">
                 <img
                     src="./img-main/мебвит лого4.png"
                     alt="Логотип Мебвит"
                     class="imgfooter"
                 >
                 <p class="footertxt">Проспект Фрунзе 77Л-2 к.224</p>
-            </div>
+            </a>
 
             <div class="footer-contacts">
                 <a href="tel:+375259527606" class="footerphone">+375 25 952-76-06</a>
                 <a href="mailto:mebvit1@yandex.by" class="footeremail">mebvit1@yandex.by</a>
             </div>
 
-            <nav class="footer-nav">
+                        <nav class="footer-nav">
                 <a href="#" class="catalogfooter">КАТАЛОГ</a>
-                <a href="./about us/index.html" class="catalogfooter">О НАС</a>
-                <a href="#" class="catalogfooter">КОНТАКТЫ</a>
+                <a href="./about-us/about.html" class="catalogfooter">О НАС</a>
+                <a href="./contacts/contacts.html" class="catalogfooter">КОНТАКТЫ</a>
             </nav>
-
-            <a href="#top" class="scroll-top-button" aria-label="Наверх">
-                <img src="./img-main/Up arrow.png" alt="Наверх">
-            </a>
         </div>
     </footer>
-
 </div>
+
+<a href="#top" class="scroll-top-button" aria-label="Наверх">
+    <img src="./img-main/Up arrow.png" alt="Наверх">
+</a>
+<div class="modal" id="gallery" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true">
+        <button class="modal-close" data-close aria-label="Закрыть">&times;</button>
+        <button class="modal-arrow modal-prev" aria-label="Назад">&#10094;</button>
+        <img class="modal-img" id="galleryImg" src="" alt="">
+        <button class="modal-arrow modal-next" aria-label="Вперёд">&#10095;</button>
+        <div class="modal-title" id="galleryTitle"></div>
+        <div class="modal-counter" id="galleryCounter"></div>
+    </div>
+</div>
+
+<script>
+const galleries = {
+    kitchen:   { title: 'Кухни',    images: ['./img-main/kitchen/1.jpg', './img-main/kitchen/2.jpg', './img-main/kitchen/3.jpg'] },
+    hall:      { title: 'Прихожие', images: ['./img-main/hall/1.jpg', './img-main/hall/2.jpg', './img-main/hall/3.jpg'] },
+    tables:    { title: 'Столы',    images: ['./img-main/tables/1.jpg', './img-main/tables/2.jpg', './img-main/tables/3.jpg'] },
+    wardrobes: { title: 'Шкафы',    images: ['./img-main/wardrobes/1.jpg', './img-main/wardrobes/2.jpg', './img-main/wardrobes/3.jpg'] },
+    walls:     { title: 'Стенки',   images: ['./img-main/walls/1.jpg', './img-main/walls/2.jpg', './img-main/walls/3.jpg'] }
+};
+
+const modal = document.getElementById('gallery');
+const imgEl = document.getElementById('galleryImg');
+const titleEl = document.getElementById('galleryTitle');
+const counterEl = document.getElementById('galleryCounter');
+let current = [], index = 0;
+
+function show() {
+    imgEl.src = current[index];
+    counterEl.textContent = (index + 1) + ' / ' + current.length;
+}
+function openGallery(key) {
+    const g = galleries[key];
+    if (!g) return;
+    current = g.images;
+    index = 0;
+    titleEl.textContent = g.title;
+    show();
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+}
+function closeGallery() {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+}
+function next() { index = (index + 1) % current.length; show(); }
+function prev() { index = (index - 1 + current.length) % current.length; show(); }
+
+document.querySelectorAll('[data-gallery]').forEach(el => {
+    el.addEventListener('click', e => {
+        e.preventDefault();
+        openGallery(el.dataset.gallery);
+    });
+});
+modal.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', closeGallery));
+modal.querySelector('.modal-next').addEventListener('click', next);
+modal.querySelector('.modal-prev').addEventListener('click', prev);
+
+document.addEventListener('keydown', e => {
+    if (!modal.classList.contains('open')) return;
+    if (e.key === 'Escape') closeGallery();
+    if (e.key === 'ArrowRight') next();
+    if (e.key === 'ArrowLeft') prev();
+});
+
+let startX = 0;
+imgEl.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+imgEl.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 50) { dx < 0 ? next() : prev(); }
+});
+</script>
 </body>
 </html>
