@@ -16,7 +16,7 @@
     </a>
 
     <nav class="header-nav">
-        <a href="#" class="catalog">КАТАЛОГ</a>
+        <a href="#catalog-bg" class="catalog">КАТАЛОГ</a>
         <a href="./about-us/about.html" class="catalog">О НАС</a>
         <a href="./contacts/contacts.html" class="catalog">КОНТАКТЫ</a>
     </nav>
@@ -39,7 +39,7 @@
 </header>
 
     <main>
-        <section class="yourMID">
+        <section class="yourMID" >
             <div class="blue-filter"></div>
 
             <div class="highlight-block">
@@ -53,9 +53,9 @@
             </div>
         </section>
 
-        <section class="test-bg">
-            <h1 class="catalog-title">
-                <span class="txt1">ВЫБЕРИТЕ</span>
+        <section class="test-bg" id="catalog-bg">
+            <h1 class="catalog-title" >
+                <span class="txt1" >ВЫБЕРИТЕ</span>
                 <span class="txt2">СВОЮ МЕБЕЛЬ</span>
             </h1>
 
@@ -77,7 +77,7 @@
     </a>
 </div>
 
-            <a href="#" class="catalog3">ВЕСЬ КАТАЛОГ</a>
+            <a href="#" class="catalog3" data-gallery="all">ВЕСЬ КАТАЛОГ</a>
         </section>
 
         <section class="consultatiy">
@@ -130,7 +130,7 @@
                     alt="Логотип Мебвит"
                     class="imgfooter"
                 >
-                <p class="footertxt">Проспект Фрунзе 77Л-2 к.224</p>
+                <p class="footertxt">г.Витебск Проспект Фрунзе 77Л-2 к.224 2-й этаж</p>
             </a>
 
             <div class="footer-contacts">
@@ -139,7 +139,7 @@
             </div>
 
                         <nav class="footer-nav">
-                <a href="#" class="catalogfooter">КАТАЛОГ</a>
+                <a href="#catalog-bg" class="catalogfooter">КАТАЛОГ</a>
                 <a href="./about-us/about.html" class="catalogfooter">О НАС</a>
                 <a href="./contacts/contacts.html" class="catalogfooter">КОНТАКТЫ</a>
             </nav>
@@ -168,7 +168,10 @@ const galleries = {
     hall:      { title: 'Прихожие', images: ['./img-main/hall/1.jpg', './img-main/hall/2.jpg', './img-main/hall/3.jpg'] },
     tables:    { title: 'Столы',    images: ['./img-main/tables/1.jpg', './img-main/tables/2.jpg', './img-main/tables/3.jpg'] },
     wardrobes: { title: 'Шкафы',    images: ['./img-main/wardrobes/1.jpg', './img-main/wardrobes/2.jpg', './img-main/wardrobes/3.jpg'] },
-    walls:     { title: 'Стенки',   images: ['./img-main/walls/1.jpg', './img-main/walls/2.jpg', './img-main/walls/3.jpg'] }
+    walls:     { title: 'Стенки',   images: ['./img-main/walls/1.jpg', './img-main/walls/2.jpg', './img-main/walls/3.jpg'] },
+    all:       { title: 'Весь каталог',   images: ['./img-main/kitchen/1.jpg', './img-main/kitchen/2.jpg', './img-main/kitchen/3.jpg',
+    './img-main/hall/1.jpg', './img-main/hall/2.jpg', './img-main/hall/3.jpg','./img-main/tables/1.jpg', './img-main/tables/2.jpg', './img-main/tables/3.jpg',
+    './img-main/wardrobes/1.jpg', './img-main/wardrobes/2.jpg', './img-main/wardrobes/3.jpg','./img-main/walls/1.jpg', './img-main/walls/2.jpg', './img-main/walls/3.jpg'] }
 };
 
 const modal = document.getElementById('gallery');
